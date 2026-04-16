@@ -1,0 +1,63 @@
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.h-full { height: 100%; }
+.w-full { width: 100%; }
+.mb-1 { margin-bottom: 0.25rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.mt-4 { margin-top: 1rem; }
+.mr-2 { margin-right: 0.5rem; }
+.gap-4 { gap: 1rem; }
+.gap-6 { gap: 1.5rem; }
+
+/* Adjusted typography for older audience - slightly larger sizes throughout */
+.text-sm { font-size: 1rem; } /* Upscaled from 0.875 */
+.text-base { font-size: 1.125rem; }
+.text-lg { font-size: 1.25rem; font-weight: 600; }
+.text-xl { font-size: 1.5rem; font-weight: 700; }
+.text-2xl { font-size: 1.75rem; font-weight: 700; }
+.text-3xl { font-size: 2.25rem; font-weight: 800; }
+
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+.font-extrabold { font-weight: 800; }
+
+.text-primary { color: var(--text-primary); }
+.text-secondary { color: var(--text-secondary); }
+.text-muted { color: var(--text-muted); }
+.text-accent-primary { color: var(--accent-primary); }
+.text-accent-success { color: var(--accent-success); }
+.text-accent-danger { color: var(--accent-danger); }
+.text-accent-warning { color: var(--accent-warning); }
+
+.opacity-80 { opacity: 0.8; }
+
+.app-container {
+  min-height: 100vh;
+  padding-bottom: 3rem;
+  background-color: #f1f5f9; /* Soft background contrasting white cards */
+}
+
+.header {
+  padding: 1.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #1e293b; /* Dark text for title */
+}
+
+.empty-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+}
